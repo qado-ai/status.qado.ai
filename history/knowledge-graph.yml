@@ -1,7 +1,7 @@
 url: https://core.qado.ai/api-v2/healthz?component=knowledge-graph
 status: up
 code: 200
-responseTime: 450
-lastUpdated: 2026-12-02T23:01:45.133Z
+responseTime: 546
+lastUpdated: 2026-12-03T23:01:49.642Z
 startTime: 2026-07-16T14:16:16.455Z
 generator: Upptime <https://github.com/upptime/upptime>
