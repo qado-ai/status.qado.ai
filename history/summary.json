@@ -22,17 +22,17 @@
     "url": "https://core.qado.ai/api-v2/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/core.qado.ai.ico",
     "slug": "platform-all-systems",
-    "status": "up",
-    "uptime": "99.74%",
-    "uptimeDay": "99.41%",
-    "uptimeWeek": "99.52%",
-    "uptimeMonth": "99.59%",
-    "uptimeYear": "99.74%",
-    "time": 1094,
-    "timeDay": 1234,
-    "timeWeek": 1020,
-    "timeMonth": 1179,
-    "timeYear": 1094,
+    "status": "down",
+    "uptime": "99.75%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "99.60%",
+    "uptimeMonth": "99.61%",
+    "uptimeYear": "99.75%",
+    "time": 1091,
+    "timeDay": 1022,
+    "timeWeek": 993,
+    "timeMonth": 1171,
+    "timeYear": 1091,
     "dailyMinutesDown": {
       "2026-07-31": 57,
       "2026-08-09": 17,
@@ -54,7 +54,7 @@
       "2026-11-18": 20,
       "2026-11-30": 19,
       "2026-12-02": 21,
-      "2026-12-03": 8
+      "2026-12-03": 0
     }
   },
   {
