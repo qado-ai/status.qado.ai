@@ -31,7 +31,7 @@
     "time": 1093,
     "timeDay": 628,
     "timeWeek": 1141,
-    "timeMonth": 1080,
+    "timeMonth": 1085,
     "timeYear": 1093,
     "dailyMinutesDown": {
       "2026-07-31": 57,
@@ -137,21 +137,21 @@
     "url": "https://core.qado.ai/api-v2/healthz?component=document-analysis",
     "icon": "https://icons.duckduckgo.com/ip3/core.qado.ai.ico",
     "slug": "document-analysis",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.43%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.98%",
     "time": 551,
-    "timeDay": 586,
-    "timeWeek": 512,
+    "timeDay": 558,
+    "timeWeek": 511,
     "timeMonth": 517,
     "timeYear": 551,
     "dailyMinutesDown": {
       "2026-09-28": 20,
       "2026-11-23": 20,
-      "2026-12-05": 0
+      "2026-12-05": 8
     }
   },
   {
