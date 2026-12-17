@@ -1,7 +1,7 @@
 url: https://core.qado.ai/api-v2/healthz
-status: up
-code: 200
-responseTime: 670
-lastUpdated: 2026-12-16T23:00:56.256Z
+status: down
+code: 503
+responseTime: 850
+lastUpdated: 2026-12-17T11:51:48.276Z
 startTime: 2026-07-16T14:15:26.674Z
 generator: Upptime <https://github.com/upptime/upptime>
