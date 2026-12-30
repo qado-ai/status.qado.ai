@@ -138,20 +138,21 @@
     "url": "https://core.qado.ai/api-v2/healthz?component=document-analysis",
     "icon": "https://icons.duckduckgo.com/ip3/core.qado.ai.ico",
     "slug": "document-analysis",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 550,
-    "timeDay": 311,
-    "timeWeek": 557,
-    "timeMonth": 546,
-    "timeYear": 550,
+    "time": 549,
+    "timeDay": 326,
+    "timeWeek": 530,
+    "timeMonth": 540,
+    "timeYear": 549,
     "dailyMinutesDown": {
       "2026-09-28": 20,
-      "2026-11-23": 20
+      "2026-11-23": 20,
+      "2026-12-30": 0
     }
   },
   {
