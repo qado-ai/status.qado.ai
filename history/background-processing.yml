@@ -1,7 +1,7 @@
 url: https://core.qado.ai/api-v2/healthz?component=background-processing
 status: up
 code: 200
-responseTime: 280
-lastUpdated: 2026-12-29T23:01:07.271Z
+responseTime: 603
+lastUpdated: 2026-12-30T23:01:11.933Z
 startTime: 2026-07-16T14:17:21.682Z
 generator: Upptime <https://github.com/upptime/upptime>
