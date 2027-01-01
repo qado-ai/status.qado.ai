@@ -1,7 +1,7 @@
 url: https://core.qado.ai/api-v2/healthz?component=document-storage
 status: up
 code: 200
-responseTime: 375
-lastUpdated: 2026-12-31T23:01:00.918Z
+responseTime: 565
+lastUpdated: 2027-01-01T23:01:04.184Z
 startTime: 2026-07-16T14:16:32.266Z
 generator: Upptime <https://github.com/upptime/upptime>
